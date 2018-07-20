@@ -18,25 +18,25 @@ nGrinder는 Groovy, Jython등으로 작성된 test script를 실행시키고 결
 # no cache server - MySQL
 mysql 서버에 대한 성능 테스트는 http://<span></span>localhost/mysql 에 대해 진행한다. 3000개에 레코드에 대해
  랜덤으로 read operation을 수행하며, 성능측정 시간은 1분, virtual user수는 6으로 설정하여 테스트를 진행했다. 결과는 아래와 같다.
-![mysql_3000_stress_test](https://hconnect.hanyang.ac.kr/SW_studio2_2017/team6/raw/61073e1939a297873ef92495ca616f7ed3248e6e/ngrinder_3000_with_hubblemon/ngrinder-mysql.png)
+![mysql_3000_stress_test](https://github.com/jkjh0819/ITE3068/blob/master/final_project/ngrinder_3000_with_hubblemon/ngrinder-mysql.png)
 
 <br>
 
 # Single cache server - Arcus
 arcus cache server를 사용한 환경에 대한 성능 테스트는 http://<span></span>localhost/arcus 에서 진행한다. 3000개에 레코드에 대해  랜덤으로 read operation을 수행하며, 성능측정 시간은 1분, virtual user수는 6으로 설정하여 테스트를 진행했다. single cache server는 arcus-memcached-1만 사용하도록 설정한 상황일 때 진행했으며 결과는 아래와 같다.
-![arcus_3000_stress_test_single](https://hconnect.hanyang.ac.kr/SW_studio2_2017/team6/raw/fdf94694c0577b1a661306d2b40d0d0805f6a2ac/ngrinder_3000_with_hubblemon/ngrinder-arcus-single.png)
+![arcus_3000_stress_test_single](https://github.com/jkjh0819/ITE3068/blob/master/final_project/ngrinder_3000_with_hubblemon/ngrinder-arcus-single.png)
 
 <br>
 
 # Multi cache server(Multinode) - Arcus
 arcus cache server를 사용한 환경에 대한 성능 테스트는 http://<span></span>localhost/arcus 에서 진행한다. 3000개에 레코드에 대해 랜덤으로 read operation을 수행하며, 성능측정 시간은 1분, virtual user수는 6으로 설정하여 테스트를 진행했다. multi cache server는 arcus-memcached-1/2/3 모두 사용하도록 설정한 상황일 때 진행했으며 결과는 아래와 같다.
-![arcus_3000_stress_test_multi](https://hconnect.hanyang.ac.kr/SW_studio2_2017/team6/raw/fdf94694c0577b1a661306d2b40d0d0805f6a2ac/ngrinder_3000_with_hubblemon/ngrinder-arcus-multi.png)
+![arcus_3000_stress_test_multi](https://github.com/jkjh0819/ITE3068/blob/master/final_project/ngrinder_3000_with_hubblemon/ngrinder-arcus-multi.png)
 
 <br>
 
 # nBase-ARC
 nBase-ARC 서버에 대한 성능 테스트는 http://<span></span>localhost/arcus 에 대해 진행한다. 3000개에 레코드에 대해  랜덤으로 read operation을 수행하며, 성능측정 시간은 1분, virtual user수는 6으로 설정하여 테스트를 진행했다. 테스트에 사용한 nBase-ARC는 4개의 클러스터로 구성되어 있다. 결과는 아래와 같다.
-![nbase_arc_3000_stress_test](https://hconnect.hanyang.ac.kr/SW_studio2_2017/team6/raw/742e679863959b202217c8d5c372aa880ac8ee0e/ngrinder_3000_with_hubblemon/ngrinder-nbase.png)
+![nbase_arc_3000_stress_test](https://github.com/jkjh0819/ITE3068/blob/master/final_project/ngrinder_3000_with_hubblemon/ngrinder-nbase.png)
 
 <br>
 
