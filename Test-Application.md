@@ -67,6 +67,7 @@ df = df.assign(CreatedAt=[gen_datetime(2010) for x in range(df.shape[0])])
 ```
 
 <br>
+
 ## mysql DB에 load하기
  mysql 공식 이미지는 data를 volume에 저장하기 때문에, container와 같은 생명주기를 가진다. 그리고 이 volume은 `docker commit`을 통해 커밋이 되지 않는다. 따라서 mysql 이미지를 아래와 같은 Dockerfile을 이용하여 volume이 없이 생성했다. 이후 `row30000.csv`를 load하여 컨테이너를 커밋할 때 30000개의 row만큼의 데이터가 같이 커밋되는 것을 볼 수 있다.
 
