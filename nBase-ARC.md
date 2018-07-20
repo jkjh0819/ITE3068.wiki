@@ -15,7 +15,7 @@ redis는 key-value store memory server로 빠른 처리 속도와 안정성을 �
 
 nBase-ARC는 이 redis 서버 4개의 cluster로 이루어져 있다.
 이는 `nbase-arc/tools/mgmt`에서 `fab main` 명령을 통해 확인할 수 있다.
-![KakaoTalk_Photo_2017-12-15-20-29-30](/uploads/9d9badc21c656608b69ed528efe756ad/KakaoTalk_Photo_2017-12-15-20-29-30.png)
+![nbase-arc](https://github.com/jkjh0819/ITE3068/blob/master/final_project/rawdata/nbase-arc.png)
 
 <br>
 
