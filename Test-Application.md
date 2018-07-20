@@ -6,12 +6,15 @@
 pip install -r requirements.txt
 ```
 <br>
+
 ## 실행방법
+
 /testapp 폴더에서 아래와 같이 실행하면 `http://localhost:5000`으로 메인페이지에 접속할 수 있다.
 ```
 python app.py
 ```
 <br>
+
 ## Database api
 #### mysql
 `http://localhost:5000/mysql`과 같은 방식으로 Database의 1에서 `MAX_RANGE`까지의 레코드 중 무작위로 하나를 불러온다.
